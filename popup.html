@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Website Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+
+    <h1>Website Blocker</h1>
+
+    <label>Blocked Websites</label>
+    <textarea id="sites" placeholder="youtube.com"></textarea>
+
+    <div class="checkbox-row">
+      <input type="checkbox" id="toggle">
+      <label for="toggle">Enable Blocking</label>
+    </div>
+
+    <button id="save">Save</button>
+
+    <p id="status" class="status-text"></p>
+
+<ul id="history"></ul>
+
+
+  </div>
+
+  <!-- ⚠️ VERY IMPORTANT -->
+  <script src="popup.js"></script>
+</body>
+</html>
